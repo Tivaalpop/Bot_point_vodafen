@@ -1,0 +1,23 @@
+# ملفات بيانات البوت الحساسة (الحسابات والباسوردات والسجل)
+shokran_accounts.json
+shokran_vouchers_history.json
+*.tmp
+
+# متغيرات البيئة والتوكنات
+.env
+.env.*
+!.env.example
+
+# ملفات بايثون المؤقتة والبيئة الافتراضية
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# ملفات النظام والمحررات
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
