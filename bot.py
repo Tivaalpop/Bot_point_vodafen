@@ -55,7 +55,7 @@ from telegram.ext import (
 #                              CONFIGURATION
 # ═════════════════════════════════════════════════════════════════════════════
 
-BOT_TOKEN: str = os.getenv("BOT_TOKEN", "9072203985:AAGkUGACbF1LUhhwlpOvckwj9kl5nj14-z4").strip()
+BOT_TOKEN: str = os.getenv("BOT_TOKEN", "YOUR_NEW_BOT_TOKEN_HERE").strip()
 ADMIN_IDS_CONFIG: Any = [1444139300]
 
 MAX_CONCURRENT_CHECKS: int = 5
