@@ -1,0 +1,12 @@
+services:
+  shokran-bot:
+    build: .
+    container_name: shokran-bot
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - shokran_data:/app/data
+
+volumes:
+  shokran_data:
