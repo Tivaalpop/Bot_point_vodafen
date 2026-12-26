@@ -14,6 +14,5 @@ COPY bot.py ./
 
 # مجلد البيانات: قاعدة البيانات + مفتاح التشفير + النسخ الاحتياطي + السجلات
 RUN mkdir -p /app/data
-VOLUME ["/app/data"]
 
 CMD ["python", "bot.py"]
